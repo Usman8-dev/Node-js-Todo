@@ -1,0 +1,52 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Welcome</h2>
+</body>
+</html> -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Task Manager</title>
+  <link rel="stylesheet" href="./stylesheets/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Task Manager</h1>
+    <form id="taskForm" action="/create" method="post">
+      <input type="text" id="title" placeholder="Task Title" required name="title" />
+      <textarea id="detail" placeholder="Task Detail" required name="details"></textarea>
+      <button type="submit">Add Task</button>
+    </form>
+  </div>
+  <% if(files.length > 0){ %>
+    <% files.forEach(function(val){ %>
+  
+        <div class="bottom">
+        <div class="main">
+            <div class="title"> <%= val%></div>
+          
+            <a href="/file/<%= val %>">Read more</a>
+            <a style="color: rgb(58, 19, 228); margin-left: 130px;" href="/edit/<%= val %>">Edit File Name</a>
+            <a style="color: red; margin-left: 90px;" href="/delete/<%= val %>">Delete File</a>
+            </div>
+        </div>
+
+    <% })%>
+
+  <% } else {%>
+    <div class="no">No task Yet.</div> 
+  <%}%>
+   
+   
+</body>
+</html>

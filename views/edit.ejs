@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Task Manager</title>
+  <link rel="stylesheet" href="./stylesheets/styles.css" />
+</head>
+<body>
+  
+ <a style="background-color: rgb(67, 106, 231); color: white; padding: 5px; margin: 15px; border-radius: 10px;" href="/">Go to Back</a> 
+ <br>
+
+
+<form style="margin-top: 50px; margin-left: 40px;" id="taskForm" action="/edit" method="post">
+      <input style="padding: 8px; margin-bottom: 5px;" type="text" placeholder="Previous Name" required name="Previous" value="<%= filename%>" /><br>
+      <input style="padding: 8px; margin-bottom: 5px;" type="text" placeholder="New Name" required name="New" /><br>
+     
+      <button style="background-color: yellow; border-radius: 5px; padding: 12px;" type="submit">Update Name</button>
+    </form>
+   
+</body>
+</html>

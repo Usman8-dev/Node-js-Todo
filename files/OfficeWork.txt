@@ -1,0 +1,2 @@
+1. Open Visual studio
+2. when create a project
